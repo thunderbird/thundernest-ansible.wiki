@@ -1,9 +1,9 @@
 The following instructions assume you are logged into the control node. Login instructions are attached as
 a **note to the private key in 1password**. All other login information for any service mentioned below is also in 1password.
 
-`    cd ~/thundernest-ansible`
-`    ansible-playbook --extra-vars "server_hostname=thunderbird3 linode_plan=4" provision-server.yml`
-`    ansible-playbook --extra-vars "server_hostname=thunderbird4 linode_plan=4" provision-server.yml`
+    cd ~/thundernest-ansible
+    ansible-playbook --extra-vars "server_hostname=thunderbird3 linode_plan=4" provision-server.yml
+    ansible-playbook --extra-vars "server_hostname=thunderbird4 linode_plan=4" provision-server.yml
 
 You can make more webheads if you want, or use different hostnames. I use plan 4 for this, which is the $40/mo 4-core plan.
 
